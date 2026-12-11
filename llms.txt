@@ -1,29 +1,94 @@
 # Cadence English
 
-> Cadence Talk is a short (3–6 minute) daily easy English podcast (A2–B1) with Mila and Leo, plus shadowing Shorts and a free web app. Episodes 1–4 were hosted by Lina and Adam.
+> Cadence is an English-learning brand for learners in every country: 20 lessons from A1 to B2 (12 free), Cadence Talk (a short daily easy English podcast at A2–B1 with hosts Mila and Leo; Episodes 1–4 were hosted by Lina and Adam), Walk & Talk videos (natural conversations recorded while walking), daily shadowing practice, a free level test and speaking tutors Mila and Leo in the Cadence web app. All content is in English.
 
-## Brand facts
-- Brand: Cadence (also Cadence English). English-learning content for learners in every country. All content is in English.
-- Podcast: Cadence Talk: Easy English Podcast. Short (3–6 minute) daily episodes at A2–B1 level, 4 to 6 useful phrases each, with a quick review at the end.
-- Hosts: Mila and Leo (from Episode 5). Episodes 1–4 were hosted by Lina and Adam.
-- Shadowing Time: daily shadowing Shorts on YouTube Shorts, TikTok, Instagram and Facebook.
-- Free web app: https://cadencelearnenglish.github.io/app/ (listen and read along, shadow and record, speaking practice, daily streak).
-- Everything is free.
+## Key facts
+- Brand: Cadence (also Cadence English). Website and app: https://cadencelearnenglish.github.io/
+- Free plan: 12 full lessons (A1, A2 and the first B1 and B2 lessons), the conversation and phrases of every lesson, all episodes, Walk & Talk transcripts, shadowing, the level test and 5 tutor minutes a week. Plus ($9.99 a month or $79.99 a year): all 20 lessons and 40 tutor minutes a month. Pro ($24.99 a month or $199.99 a year): 120 tutor minutes a month and video calls. Paid plans open soon; a waitlist is open now.
+- The app is a web app that installs to the phone home screen (iPhone and Android), no app store needed: https://cadencelearnenglish.github.io/app/
 
-## Pages
-- [Home](https://cadencelearnenglish.github.io/): overview of Cadence Talk, Shadowing Time and the app
-- [Free app](https://cadencelearnenglish.github.io/app/): the Cadence web app
-- [Questions learners ask](https://cadencelearnenglish.github.io/faq/): answer-first replies, each linked to an episode
-- [Episode 1: Never Give Up](https://cadencelearnenglish.github.io/episodes/1/): What to do when a goal feels too big: make it smaller, and keep going.
-- [Episode 2: Afraid to Speak English?](https://cadencelearnenglish.github.io/episodes/2/): The fear of speaking, why mistakes help you grow, and simple daily habits that build confidence.
-- [Episode 3: First Job Interview in English](https://cadencelearnenglish.github.io/episodes/3/): The questions you will hear most in a job interview, and simple answers you can use.
-- [Episode 4: Renting an Apartment in English](https://cadencelearnenglish.github.io/episodes/4/): The English you need to find a place, visit it and talk to a landlord: rent, bills, viewings, the deposit and the lease.
-- [How do I answer “Tell me about yourself” in a job interview?](https://cadencelearnenglish.github.io/questions/tell-me-about-yourself/): short answer-first page, taught in Cadence Talk Episode 3
-- [What can I say in English when I don’t understand a question?](https://cadencelearnenglish.github.io/questions/dont-understand-a-question/): short answer-first page, taught in Cadence Talk Episode 3
-- [How do I ask about renting an apartment in English?](https://cadencelearnenglish.github.io/questions/renting-an-apartment/): short answer-first page, taught in Cadence Talk Episode 4
-- [How do I stop being afraid to speak English?](https://cadencelearnenglish.github.io/questions/afraid-to-speak-english/): short answer-first page, taught in Cadence Talk Episode 2
+## Main pages
+- [Lessons A1 to B2](https://cadencelearnenglish.github.io/learn/)
+- [Free level test](https://cadencelearnenglish.github.io/level-test/)
+- [Cadence Talk podcast](https://cadencelearnenglish.github.io/podcast/)
+- [Walk & Talk](https://cadencelearnenglish.github.io/walk-and-talk/)
+- [Shadowing practice](https://cadencelearnenglish.github.io/shadowing/)
+- [Phrase library](https://cadencelearnenglish.github.io/phrases/)
+- [Speaking tutors](https://cadencelearnenglish.github.io/tutors/)
+- [Plans](https://cadencelearnenglish.github.io/pricing/)
+- [Questions learners ask](https://cadencelearnenglish.github.io/faq/)
 
-## Listen
+## Lessons
+- [Introduce Yourself (A1)](https://cadencelearnenglish.github.io/learn/a1/introduce-yourself/): Say hello, give your name, say where you are from and what you do.
+- [Ordering a Coffee (A1)](https://cadencelearnenglish.github.io/learn/a1/ordering-coffee/): Order a drink and a snack, choose a size and pay.
+- [Talking About Your Day (A1)](https://cadencelearnenglish.github.io/learn/a1/daily-routine/): Describe your daily routine with simple times and everyday verbs.
+- [Asking for Directions (A1)](https://cadencelearnenglish.github.io/learn/a1/asking-for-directions/): Stop someone politely, ask the way and understand simple directions.
+- [Shopping and Prices (A1)](https://cadencelearnenglish.github.io/learn/a1/shopping-and-prices/): Ask about prices, sizes and colours, and pay in a shop.
+- [Small Talk at Work (A2)](https://cadencelearnenglish.github.io/learn/a2/small-talk-at-work/): Start a short friendly chat, keep it going and end it politely.
+- [At the Doctor's (A2)](https://cadencelearnenglish.github.io/learn/a2/at-the-doctor/): Make an appointment, describe how you feel and understand simple advice.
+- [Checking In at a Hotel (A2)](https://cadencelearnenglish.github.io/learn/a2/hotel-check-in/): Check in, ask about breakfast and Wi-Fi, and ask for help with a problem.
+- [Making a Phone Call (A2)](https://cadencelearnenglish.github.io/learn/a2/phone-calls/): Start and end a call, ask for someone, and handle a bad line.
+- [Renting an Apartment (A2)](https://cadencelearnenglish.github.io/learn/a2/renting-an-apartment/): Ask about rent, bills, a viewing and the lease.
+- [Your First Job Interview in English (B1)](https://cadencelearnenglish.github.io/learn/b1/job-interview/): Answer common interview questions clearly and buy time when you need it.
+- [Speaking Up in Meetings (B1)](https://cadencelearnenglish.github.io/learn/b1/meetings/): Give an idea, ask for clarification and agree or disagree in a team meeting.
+- [Making a Polite Complaint (B1)](https://cadencelearnenglish.github.io/learn/b1/polite-complaint/): Explain a problem calmly, say what you want and get a result.
+- [Telling a Short Story (B1)](https://cadencelearnenglish.github.io/learn/b1/telling-a-story/): Tell a short personal story with a clear beginning, middle and end.
+- [Giving Your Opinion (B1)](https://cadencelearnenglish.github.io/learn/b1/giving-opinions/): Share an opinion, give a reason and an example, and ask what others think.
+- [Negotiating a Better Deal (B2)](https://cadencelearnenglish.github.io/learn/b2/negotiating/): Ask for a better price or terms, make offers and reach a fair agreement.
+- [Giving a Short Presentation (B2)](https://cadencelearnenglish.github.io/learn/b2/presentations/): Open with a hook, guide your audience through the points and close with impact.
+- [Disagreeing Politely (B2)](https://cadencelearnenglish.github.io/learn/b2/disagreeing-politely/): Disagree without sounding rude, and keep the relationship strong.
+- [Networking at Events (B2)](https://cadencelearnenglish.github.io/learn/b2/networking/): Start conversations with strangers, talk about your work and follow up afterwards.
+- [Clear Professional Emails (B2)](https://cadencelearnenglish.github.io/learn/b2/professional-emails/): Write short, clear, polite emails for requests, updates and follow-ups.
+
+## Podcast episodes
+- [Episode 1: Never Give Up](https://cadencelearnenglish.github.io/podcast/1/): What to do when a goal feels too big: make it smaller, and keep going.
+- [Episode 2: Afraid to Speak English?](https://cadencelearnenglish.github.io/podcast/2/): The fear of speaking, why mistakes help you grow, and simple daily habits that build confidence.
+- [Episode 3: First Job Interview in English](https://cadencelearnenglish.github.io/podcast/3/): The questions you will hear most in a job interview, and simple answers you can use.
+- [Episode 4: Renting an Apartment in English](https://cadencelearnenglish.github.io/podcast/4/): The English you need to find a place, visit it and talk to a landlord: rent, bills, viewings, the deposit and the lease.
+- [Episode 5: Small Talk at Work](https://cadencelearnenglish.github.io/podcast/5/): Quick, friendly chats at the coffee machine or before a meeting: how to start, keep it going and end politely.
+- [Episode 6: Starting a Small Business](https://cadencelearnenglish.github.io/podcast/6/): How to talk about a business idea in English: start small, test the market and find your first customer.
+- [Episode 7: Contracts Made Simple](https://cadencelearnenglish.github.io/podcast/7/): The questions to ask before you sign up for anything: take your time, read the small print and ask about fees.
+- [Episode 8: Digital Detox](https://cadencelearnenglish.github.io/podcast/8/): Talking about screen time in English: what a digital detox is, and easy phrases to change your phone habits.
+- [Episode 9: Asking for a Raise](https://cadencelearnenglish.github.io/podcast/9/): How to ask about your salary politely, and what to say if the answer is "not right now".
+- [Episode 10: At the Airport](https://cadencelearnenglish.github.io/podcast/10/): Check-in, bags, delays and gates: easy English for every step at the airport.
+- [Episode 11: Shopping Online](https://cadencelearnenglish.github.io/podcast/11/): Wrong size, wrong colour? How to return an order, ask for a refund or an exchange.
+- [Episode 12: Writing a CV](https://cadencelearnenglish.github.io/podcast/12/): Strong, simple English for your CV: action words, numbers and a clear profile.
+- [Episode 13: Making Friends](https://cadencelearnenglish.github.io/podcast/13/): How to start a friendly chat, ask about hobbies and keep in touch as an adult.
+- [Episode 14: Work Emails](https://cadencelearnenglish.github.io/podcast/14/): A nice start, a clear middle and a polite end: emails your boss will smile at.
+- [Episode 15: Speaking in Meetings](https://cadencelearnenglish.github.io/podcast/15/): How to join the conversation and share your idea before someone else does.
+- [Episode 16: Phone Calls](https://cadencelearnenglish.github.io/podcast/16/): Calls in English without the fear: ask people to slow down and handle a bad line.
+- [Episode 17: Ordering Food](https://cadencelearnenglish.github.io/podcast/17/): Order in a restaurant with confidence: ask for recommendations and change your dish.
+- [Episode 18: Booking a Hotel](https://cadencelearnenglish.github.io/podcast/18/): Book the right dates, ask about check-out and get a late check-out.
+- [Episode 19: At the Doctor's](https://cadencelearnenglish.github.io/podcast/19/): Make an appointment and explain how you feel, and for how long.
+
+## Walk & Talk
+- [Walk & Talk 01: Afraid to Speak English?](https://cadencelearnenglish.github.io/walk-and-talk/1/): Why your mind goes blank when someone speaks English to you, and three simple tricks to keep talking.
+- [Walk & Talk 02: Lost in a Snowstorm](https://cadencelearnenglish.github.io/walk-and-talk/2/): A story about a dead phone, a snowstorm and a kind stranger, with polite phrases for asking for help.
+- [Walk & Talk 03: Train Talk: The Wrong Seat](https://cadencelearnenglish.github.io/walk-and-talk/3/): Funny train stories with the phrases you need for seats, delays and small mistakes.
+- [Walk & Talk 04: At the Market](https://cadencelearnenglish.github.io/walk-and-talk/4/): How to order, ask for recommendations and pay at a busy market without pointing and saying "this one".
+- [Walk & Talk 05: Lost in the City](https://cadencelearnenglish.github.io/walk-and-talk/5/): Asking for directions politely, understanding the answer and checking you got it right.
+
+## Guides
+- [How to Practise Speaking English Alone](https://cadencelearnenglish.github.io/guides/how-to-practise-speaking-english-alone/): You can practise speaking alone by shadowing short audio every day, describing what you see out loud, recording yourself and comparing, and having short conversations with a speaking tutor. Ten focused minutes a day works better than one long session a week.
+- [What Is Shadowing in English? A Simple Guide](https://cadencelearnenglish.github.io/guides/what-is-shadowing/): Shadowing means listening to a short sentence and saying it out loud right after the speaker, copying the rhythm, stress and sounds. It trains your mouth and your ear at the same time, and a few minutes every day builds real speaking confidence.
+- [Small Talk in English: 25 Easy Phrases](https://cadencelearnenglish.github.io/guides/small-talk-phrases/): Start small talk with an easy, friendly question like "How's your week going?", answer briefly, and always ask back: "How about you?" Keep it light, follow up on what the other person says, and end with "I'd better get back to work. Talk to you later!"
+- [Job Interview English: Questions, Answers and Phrases](https://cadencelearnenglish.github.io/guides/job-interview-english-phrases/): Prepare short answers to the five most common questions: tell me about yourself, why this role, strengths, weaknesses and your questions. Use a simple structure, keep each answer under a minute, and use "That's a good question. Let me think for a moment" when you need time.
+- [How to Sound More Natural in English](https://cadencelearnenglish.github.io/guides/sound-more-natural-in-english/): To sound more natural, learn phrases in chunks, use contractions like I'm and don't, link words together when you speak, use a few natural fillers like "well" and "you know", and react with short phrases like "Oh, nice!" and "No way!"
+- [English for Travel: Phrases for Every Situation](https://cadencelearnenglish.github.io/guides/english-for-travel/): The most useful travel phrases are polite requests and checks: "Could I get ...?", "Excuse me, sorry to bother you", "Is this the way to ...?", "Could you say that again a bit slower?" and "What do I owe you?" With these you can handle hotels, cafés, markets and directions.
+
+## Questions
+- [How do I answer "Tell me about yourself" in a job interview?](https://cadencelearnenglish.github.io/questions/tell-me-about-yourself/): Answer in three parts: who you are now, what you have done, and why you want this job.
+- [What can I say in English when I don't understand a question?](https://cadencelearnenglish.github.io/questions/dont-understand-a-question/): Say "Sorry, could you repeat that, please?"
+- [How do I ask about renting an apartment in English?](https://cadencelearnenglish.github.io/questions/renting-an-apartment/): Start with "Is the apartment still available?"
+- [How do I stop being afraid to speak English?](https://cadencelearnenglish.github.io/questions/afraid-to-speak-english/): Treat every mistake as proof that you are trying, and build a small speaking habit each day.
+- [How do I start small talk at work in English?](https://cadencelearnenglish.github.io/questions/start-small-talk-at-work/): Ask an easy, friendly question like "How's your week going?" and always ask back.
+- [How do I ask for directions politely in English?](https://cadencelearnenglish.github.io/questions/ask-for-directions/): Start with "Excuse me, sorry to bother you", then ask "Do you know how to get to ...?"
+- [What do I say when I buy something at a market in English?](https://cadencelearnenglish.github.io/questions/order-at-a-market/): Use "Could I get ...?" to order, and "What do I owe you?" to ask the price.
+- [How do I tell someone they're in my seat in English?](https://cadencelearnenglish.github.io/questions/someone-in-my-seat/): Say "Excuse me, I think you're in my seat."
+- [How do I ask if a business idea will work in English?](https://cadencelearnenglish.github.io/questions/is-there-a-market-for-this/): Ask "Is there a market for this?"
+- [What does digital detox mean in English?](https://cadencelearnenglish.github.io/questions/digital-detox-meaning/): A digital detox is a short break from screens, like one evening or one day at the weekend.
+
+## Listen and follow
 - YouTube: https://www.youtube.com/@CadenceLearnEnglish
 - Spotify: https://open.spotify.com/show/4Lr0XZK6H7RtujGZd8yFxa
 - Apple Podcasts: https://podcasts.apple.com/us/podcast/cadence-talk-easy-english-podcast/id6835069799
